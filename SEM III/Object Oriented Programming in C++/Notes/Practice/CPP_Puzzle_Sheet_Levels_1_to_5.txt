@@ -1,0 +1,77 @@
+C++ PROGRAMMING PUZZLE SHEET
+Levels 1–5 | Practice progression
+
+LEVEL 1 — BASIC LOGIC & ARRAYS (Easy)
+1. Two Sum — Find two elements whose sum equals a target.
+2. Reverse an Array — Reverse the order of an array's elements.
+3. Find the Largest & Smallest — Find the maximum and minimum values.
+4. Second Largest Number — Find the second distinct-largest value.
+5. Contains Duplicate — Determine whether any value appears more than once.
+6. Move Zeroes — Move all zeroes to the end while preserving the order of non-zero elements.
+7. Missing Number — Find the missing value from a sequence.
+8. Remove Duplicates — Remove duplicate values from an array.
+
+LEVEL 2 — SIMILAR TO TWO SUM (Easy–Intermediate)
+9. Pair With Given Difference — Find two numbers whose difference equals a target.
+10. Three Sum — Find three numbers whose sum equals a target.
+11. Pair Sum Closest to Target — Find the pair whose sum is closest to a target.
+12. Count Pairs With Given Sum — Count pairs that add up to a target.
+13. Find All Pairs — Print all pairs that add up to a target.
+14. Best Time to Buy and Sell Stock — Find the maximum profit from a price array.
+15. Majority Element — Find an element appearing more than n/2 times.
+16. Intersection of Two Arrays — Find elements common to two arrays.
+
+LEVEL 3 — STRINGS (Easy–Intermediate)
+17. Palindrome — Check whether a string reads the same forward and backward.
+18. Valid Anagram — Check whether two strings contain the same characters with the same frequencies.
+19. First Non-Repeating Character — Find the first character that occurs only once.
+20. Reverse Words in a String — Reverse the order of words in a string.
+21. Longest Common Prefix — Find the longest prefix shared by a group of strings.
+22. Character Frequency — Count how often each character appears.
+23. Remove Duplicate Characters — Remove repeated characters from a string.
+24. Valid Parentheses — Determine whether brackets are correctly balanced and nested.
+
+LEVEL 4 — MATHEMATICAL & NUMBER PUZZLES (Easy)
+25. FizzBuzz — Print rules-based output for numbers in a range (e.g., multiples of 3/5).
+26. Prime Number — Check whether a number is prime.
+27. Fibonacci — Generate Fibonacci numbers.
+28. Armstrong Number — Check whether a number equals the sum of its digits raised to the number of digits.
+29. Reverse an Integer — Reverse the digits of an integer.
+30. Palindrome Number — Check whether an integer reads the same in reverse.
+31. GCD & LCM — Find the greatest common divisor and least common multiple of two numbers.
+32. Count Digits — Count the digits in an integer.
+33. Digital Root — Repeatedly sum digits until one digit remains.
+34. Sieve of Eratosthenes — Generate all primes up to a given limit efficiently.
+
+LEVEL 5 — MORE CHALLENGING LOGIC (Intermediate)
+35. Maximum Subarray Sum — Find the contiguous subarray with the largest sum (Kadane's Algorithm).
+36. Rotate Array — Rotate an array left or right by k positions.
+37. Binary Search — Search a sorted array efficiently.
+38. Merge Two Sorted Arrays — Combine two sorted arrays into one sorted result.
+39. Sort 0s, 1s and 2s — Sort an array containing only 0, 1, and 2 efficiently.
+40. Longest Consecutive Sequence — Find the longest run of consecutive integer values.
+41. Subarray Sum Equals K — Find/count contiguous subarrays whose sum equals k.
+42. Sliding Window Maximum — Find the maximum value in every window of size k.
+
+SUGGESTED 14-DAY PRACTICE ORDER
+Day 1: Two Sum
+Day 2: Contains Duplicate
+Day 3: Reverse an Array
+Day 4: Second Largest
+Day 5: Move Zeroes
+Day 6: Palindrome Number
+Day 7: Valid Anagram
+Day 8: Count Pairs With Given Sum
+Day 9: Binary Search
+Day 10: Best Time to Buy and Sell Stock
+Day 11: Valid Parentheses
+Day 12: Rotate Array
+Day 13: Maximum Subarray Sum
+Day 14: Three Sum
+
+PRACTICE RULES
+- Spend about 20–30 minutes attempting each problem before asking for a hint.
+- First solve it with the simplest method you understand; optimize afterward.
+- Test edge cases: duplicates, negative numbers, zero, and very small arrays.
+- For early array problems, try basic arrays and loops before using STL containers (vector, map, set), unless the task requires them.
+- Ask for hints rather than full solutions when stuck.
